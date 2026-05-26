@@ -1,0 +1,2 @@
+version=1
+message=hello from build 1
